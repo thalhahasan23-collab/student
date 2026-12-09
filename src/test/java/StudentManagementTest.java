@@ -5,16 +5,19 @@ public class StudentManagementTest {
 
     @Test
     public void testPassResult() {
-        assertEquals("PASS", studentmanagement.getStudentResult(75));
+        assertEquals("PASS",
+            StudentManagement.getStudentResult(75));
     }
 
     @Test
     public void testFailResult() {
-        assertEquals("FAIL", studentmanagement.getStudentResult(35));
+        assertEquals("FAIL",
+            StudentManagement.getStudentResult(35));
     }
 
     @Test
     public void testMinimumPassMark() {
-        assertEquals("PASS", studentmanagement.getStudentResult(50));
+        assertEquals("PASS",
+            StudentManagement.getStudentResult(50));
     }
 }

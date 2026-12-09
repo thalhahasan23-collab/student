@@ -1,4 +1,4 @@
-public class studentmanagement {
+public class StudentManagement {
 
     public static String getStudentResult(int marks) {
         if (marks >= 50) {
