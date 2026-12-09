@@ -18,7 +18,7 @@ mvn clean package
 java -cp target/classes StudentManagement
 ```
 
-The tests cover passing marks, failing marks, and the minimum passing mark. A successful package build creates `target/StudentManagement-1.0.jar`.
+The console program displays three sample student records, including marks and results. The tests cover passing marks, failing marks, the minimum passing mark, and displaying multiple records. A successful package build creates `target/StudentManagement-1.0.jar`.
 
 ## GitHub
 
